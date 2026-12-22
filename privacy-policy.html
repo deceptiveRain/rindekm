@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — RindeKM</title>
+  <style>
+    :root {
+      --bg: #0e1116;
+      --card: #161b22;
+      --stroke: #27303c;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #00e676;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 60px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header {
+      border-bottom: 1px solid var(--stroke);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: #0a2e1d;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; color: #fff; }
+    h2 { margin: 26px 0 10px; font-size: 18px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 15px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--stroke);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="badge">PRIVACIDAD 100% LOCAL</span>
+      <h1>Política de Privacidad de RindeKM</h1>
+      <p class="muted">Aplicación: <strong>RindeKM</strong> (<code>com.rindekm.app</code>) &bull; Última actualización: Diciembre 2026</p>
+    </div>
+
+    <p>
+      En <strong>RindeKM</strong> respetamos tu privacidad. Esta política explica con claridad qué permisos solicita la aplicación, cómo se procesa la información en tu dispositivo y qué servicios de terceros se utilizan.
+    </p>
+
+    <div class="card">
+      <strong>Resumen clave:</strong> RindeKM analiza las ofertas de viaje visibles en pantalla de forma <strong>100% local (offline) en la memoria RAM de tu teléfono</strong>. No guardamos capturas de pantalla, no grabamos video y no enviamos imágenes de tu pantalla a ningún servidor.
+    </div>
+
+    <h2>1. Permisos que solicita RindeKM y para qué se usan</h2>
+    <ul>
+      <li><strong>Captura de pantalla (<code>MediaProjection</code> / Servicio en primer plano):</strong> Se solicita únicamente cuando tú inicias tu turno y aceptas el diálogo oficial de Android. Se usa exclusivamente para leer en tiempo real tarifas, distancias, tiempos y calificaciones visibles en pantalla mediante reconocimiento óptico de texto local (Google ML Kit). Cada cuadro se descarta inmediatamente de la memoria RAM tras calcularse. Puedes detenerlo en cualquier momento desde la notificación persistente.</li>
+      <li><strong>Superposición sobre otras aplicaciones (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Se utiliza únicamente para mostrar la burbuja flotante y la tarjeta compacta con tu cálculo de <code>$/km</code>, <code>$/hora</code> y ganancia libre estimada.</li>
+      <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>):</strong> Necesario en Android 13+ para mostrar la notificación activa con el botón <em>Detener</em> mientras el análisis está encendido.</li>
+      <li><strong>Vibración (<code>VIBRATE</code>):</strong> Alertas táctiles opcionales cuando llega una oferta rentable o hacia una zona marcada por ti.</li>
+    </ul>
+
+    <p>
+      <strong>RindeKM NO utiliza el Servicio de Accesibilidad de Android (<code>AccessibilityService</code>)</strong> ni realiza toques, clics o acciones automáticas en aplicaciones de terceros. Es una herramienta independiente, exclusivamente informativa, sin afiliación con ninguna plataforma de movilidad o reparto.
+    </p>
+
+    <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+    <p>
+      Tus parámetros de vehículo (precio de gasolina, rendimiento en km/L, metas de rentabilidad, calificación mínima y palabras clave de zonas a evitar) así como tu resumen estadístico de los últimos 30 días se guardan <strong>únicamente en el almacenamiento interno de tu teléfono</strong>. No creamos cuentas ni enviamos tu historial personal a servidores propios.
+    </p>
+
+    <h2>3. Servicios de terceros utilizados</h2>
+    <ul>
+      <li><strong>Google ML Kit (Reconocimiento de texto en el dispositivo):</strong> Opera localmente en el dispositivo para extraer texto de las ofertas sin subir imágenes a la nube.</li>
+      <li><strong>Firebase Remote Config (Google LLC):</strong> Descarga periódicamente una configuración técnica genérica (reglas de lectura de texto) para mantener la compatibilidad sin requerir actualizaciones constantes de la app. No recibe capturas ni datos de tus viajes.</li>
+      <li><strong>Google Play Billing (Google LLC):</strong> Gestiona de forma segura las suscripciones (Semanal, Mensual, Anual) y códigos promocionales. RindeKM nunca tiene acceso a los datos de tu tarjeta ni a tu información bancaria.</li>
+    </ul>
+
+    <h2>4. Eliminación de datos y control del usuario</h2>
+    <p>
+      Puedes eliminar todos los datos locales de RindeKM en cualquier momento borrando los datos de la aplicación desde los ajustes de Android o desinstalando la app. Las suscripciones se administran y cancelan en cualquier momento directamente desde <em>Google Play &rarr; Pagos y suscripciones</em>.
+    </p>
+
+    <h2>5. Privacidad de menores</h2>
+    <p>
+      RindeKM está diseñada exclusivamente para conductores y repartidores mayores de 18 años. No recopilamos intencionalmente información de menores de edad.
+    </p>
+
+    <h2>6. Cambios a esta política y contacto</h2>
+    <p>
+      Podemos actualizar esta política para reflejar mejoras o requisitos legales. Si tienes dudas o solicitudes relacionadas con privacidad, escríbenos a:
+      <strong>soporte@rindekm.app</strong> <em>(reemplaza este correo por tu correo real de soporte antes de publicar)</em>.
+    </p>
+
+    <footer>
+      &copy; 2026 RindeKM. Aplicación independiente de cálculo de rentabilidad para conductores.
+    </footer>
+  </div>
+</body>
+</html>
